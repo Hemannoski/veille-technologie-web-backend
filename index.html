@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECHNOLOGIES WEB BACKEND</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Carte 5 : conclusion -->
+  <section class="title">
+    <h1>LES TECHNOLOGIES WEB BACKEND</h1>
+  </section>
+
+  <section class="api-container">
+
+    <div class="api-card">
+      <h3>LES TECHNOLOGIES WEB BACKEND SQLITE, MYSQL, MONGODB</h3>
+      <p>
+        SQLite, MySQL et MongoDB sont des bases de données populaires avec des forces distinctes selon les besoins en
+        scalabilité, structure et performance. Voici un aperçu de leurs avantages, inconvénients et exemples
+        d'applications réelles
+      </p>
+    </div>
+
+    <!-- Carte 1 : Définition -->
+    <div class="api-card">
+      <h3>SQLITE</h3>
+      <p>
+        Avantages :
+      </p>
+      <ul>
+        <li>Léger et autonome : stocké en un seul fichier, sans serveur, idéal pour les appareils embarqués ou mobiles ;
+          faible consommation de ressources.</li>
+        <li>Facile à déployer : zéro configuration, portable et fiable pour les petites applications.</li>
+      </ul>
+      <p>
+        Inconvénients :
+      </p>
+      <ul>
+        <li>Scalabilité limitée : performances dégradées avec de gros volumes ou haute concurrence (un seul utilisateur
+          à la fois).</li>
+        <li>Fonctionnalités réduites : pas de procédures stockées avancées ni récupération robuste après panne.</li>
+      </ul>
+      <p>
+        Cas d’utilisation :
+        Parfait pour les applications mobiles, les petits sites web, les outils de développement ou les projets
+        personnels.
+      </p>
+      <p>
+        En résumé, SQLite est parfait pour les applications légères et mobiles, mais pas adapté aux systèmes à grande
+        échelle ou à forte charge.
+      </p>
+      <p>
+        Exemples d'Applications utilisant SQLite :
+      </p>
+      <ul>
+        <li>Applications Apple (iOS, iTunes), Android, Firefox, Adobe Lightroom, Dropbox (côté client).</li>
+      </ul>
+    </div>
+
+    <!-- Carte 2 : Fonctionnement -->
+    <!-- Carte 1 : Définition -->
+    <div class="api-card">
+      <h3>MYSQL</h3>
+      <p>
+        Avantages :
+      </p>
+      <ul>
+        <li>Haute performance et fiabilité : open source, supporte divers moteurs de stockage, scalable pour charges
+          modérées.</li>
+        <li>Large communauté et sécurité : adapté aux sites web et e-commerce avec transactions sécurisées.</li>
+      </ul>
+      <p>
+        Inconvénients :
+      </p>
+      <ul>
+        <li>Évolutivité challengée : difficultés avec très gros volumes ou trafic intense (goulets d'étranglement).</li>
+        <li>Manque de robustesse en cas de panne : pas de récupération automatique robuste.</li>
+        <li>Rigidité : dépendant de SQL, moins flexible pour schémas dynamiques.</li>
+      </ul>
+      <p>
+        Cas d’utilisation :
+        Idéal pour les sites web, applications d’entreprise, e-commerce, et projets nécessitant une base de données
+        relationnelle robuste.
+      </p>
+      <p>
+        En résumé, MySQL est parfait pour les applications légères et mobiles, mais pas adapté aux systèmes à grande
+        échelle ou à forte charge.
+      </p>
+      <p>
+        Exemples d'Applications utilisant MySQL :
+      </p>
+      <ul>
+        <li>WordPress, Facebook, Netflix, Uber, sites e-commerce comme Shopify.</li>
+      </ul>
+    </div>
+
+    <!-- Carte 2 : Les Requetes -->
+    <!-- Carte 1 : Définition -->
+    <div class="api-card">
+      <h3>MONGODB</h3>
+      <p>
+        Avantages :
+      </p>
+      <ul>
+        <li>Flexibilité : NoSQL orienté documents, schémas dynamiques, idéal pour données non structurées et scalabilité
+          horizontale.</li>
+        <li>Évolutif et rapide : répls applications.ication facile, bon pour apps en temps réel comme IoT ou contenu
+          utilisateur.</li>
+      </ul>
+      <p>
+        Inconvénients :
+      </p>
+      <ul>
+        <li>Consommation stockage élevée : dénormalisation augmente la taille des données ; pas de JOINs natifs.</li>
+        <li>Moins adapté aux relations complexes : nécessite indexation minutieuse, transactions limitées.</li>
+      </ul>
+      <p>
+        Cas d’utilisation :
+        Parfait pour les applications avec données non structurées, évolutives, ou nécessitant une grande flexibilité
+        (ex : réseaux sociaux, IoT).
+      </p>
+      <p>
+        En résumé, MongoDB est parfait pour les applications légères et mobiles, mais pas adapté aux systèmes à grande
+        échelle ou à forte charge.
+      </p>
+      <p>
+        Exemples d'Applications utilisant MongoDB :
+      </p>
+      <ul>
+        <li>Uber (données rides en temps réel), LinkedIn, eBay, Forbes, Lyft.</li>
+      </ul>
+    </div>
+
+    <div class="api-card">
+      <h3>Comment choisir entre SQLite MySQL et MongoDB pour un projet</h3>
+      <p>
+        Le choix entre SQLite, MySQL et MongoDB dépend principalement de la taille du projet, de la structure des
+        données, des besoins en scalabilité et des ressources disponibles. Évaluez vos priorités comme la simplicité,
+        les performances ou la flexibilité pour décider.
+      </p>
+      <p>
+        Taille et complexité : SQLite pour petits projets locaux ; MySQL pour applications web moyennes avec relations ;
+        MongoDB pour données variables ou volumes massifs.
+      </p>
+      <p>
+        Structure des données : Schémas fixes → MySQL ; flexibles/non structurées → MongoDB ; simple embarqué → SQLite.
+      </p>
+      <p>
+        Scalabilité et concurrence : SQLite limité ; MySQL vertical/horizontale modérée ; MongoDB excellente
+        horizontalement.
+      </p>
+      <p>
+        Performances : Écritures rapides → MongoDB ; lectures structurées → MySQL ; léger → SQLite.
+      </p>
+      <p>
+        Coût et compétences : Tous gratuits/open source, mais évaluez l'équipe (SQL vs NoSQL).
+      </p>
+
+
+    </div>
+
+
+  </section>
+
+  <!-- Carte 5 : conclusion -->
+  <section class="conclusion">
+    <h2>Conclusion</h2>
+    <p class="text-conclusion">
+      En conclusion, pour un petit projet local ou mobile avec données structurées simples, optez pour SQLite grâce à sa
+      légèreté et ses performances locales supérieures. MySQL convient aux applications web moyennes nécessitant
+      relations et transactions fiables, tandis que MongoDB domine pour la scalabilité horizontale et les données
+      flexibles à gros volumes. Évaluez vos besoins en taille, concurrence et structure pour trancher, en testant un
+      prototype.
+    </p>
+  </section>
+
+</body>
+
+</html>
